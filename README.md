@@ -89,13 +89,24 @@
 
 <details>
 <summary>𝐘𝐨𝐮 𝐜𝐚𝐦𝐞 𝐭𝐡𝐢𝐬 𝐟𝐚𝐫, 𝐰𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 𝐦𝐲 𝐲𝐮𝐦𝐞𝐬𝐥𝐨𝐩 𝐜𝐨𝐫𝐧𝐞𝐫 .ᐟ.ᐟ </summary>
+
+<table>
 <p align="center">
-<img width="350" height="194" alt="gif" src="https://64.media.tumblr.com/42fb9aad5a6b25362c8c6952c1530d4c/9be5ce22e6f6127b-8a/s1280x1920/d856239de65c8538d5ae0078f59ae23c3f027dc7.gifv" />
-<img width="350" height="194" alt="gif" src="https://64.media.tumblr.com/ce5b6f3f0211da1168178bbeaa9013c3/98190e248365d9c4-ea/s540x810/cbe994224492b43abd659214901eb6c8c8f5c9b3.gifv" />
+  <tr> 
+     <td> <img width="350" height="194" alt="gif" src="https://64.media.tumblr.com/42fb9aad5a6b25362c8c6952c1530d4c/9be5ce22e6f6127b-8a/s1280x1920/d856239de65c8538d5ae0078f59ae23c3f027dc7.gifv" />
+     <td> <img width="350" height="194" alt="gif" src="https://64.media.tumblr.com/ce5b6f3f0211da1168178bbeaa9013c3/98190e248365d9c4-ea/s540x810/cbe994224492b43abd659214901eb6c8c8f5c9b3.gifv" />
+</table>
 
 <div align="center"> 
 <a href="https://github.com/pt-hall-of-media">𝙿𝚘𝚗𝚢𝚝𝚘𝚠𝚗'𝚜 𝚂𝚎𝚙𝚑𝚒𝚛𝚘𝚝𝚑</a>
 <p align="center"> 𝚂𝚎𝚙𝚑𝚒𝚛𝚘𝚝𝚑 𝚢𝚞𝚖𝚎 🪽
 𝚂𝚎𝚕𝚎𝚌𝚝𝚒𝚟𝚎 𝚜𝚑𝚊𝚛𝚎
 <p align="center">
-<img width="551" height="413" alt="ship 1" src="https://github.com/user-attachments/assets/78f7818e-4d69-4da0-9542-51431fe63d7c" />
+<img width="688" height="344" alt="ship 1" src="https://github.com/user-attachments/assets/c92db96e-322f-4de3-8aae-d74cd140eaa1" />
+
+<table>
+  <tr>
+    <td><img width="198" height="112" alt="image" src="https://github.com/user-attachments/assets/c4bf4a33-a21e-41a6-92fd-746216dae5c5" />
+    <td><img width="198" height="112" alt="image" src="https://github.com/user-attachments/assets/e5d12b19-3cd0-40ab-90b3-d7edd9517330" />
+    <td><img width="198" height="112" alt="image" src="https://github.com/user-attachments/assets/ff68a38a-3931-4e5f-9147-b2316b45c9d7" />
+</table>

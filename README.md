@@ -1,9 +1,9 @@
 <table>
   <tr>
-    <td><img width="620" height="831" alt="image" src="https://github.com/user-attachments/assets/eec1d918-9e55-41e8-afa0-e3fd257ce616" />
-    <td> <div align="center"> <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f8f2aeb6-c020-4ed3-8814-5e52395d39c6" />
+    <td><img width="480" height="668" alt="eve profile" src="https://github.com/user-attachments/assets/851194cd-f475-4f16-9424-57cf4e0e8e3b" />
+    <td> <div align="center"> <img width="300" height="300" alt="eve icon" src="https://github.com/user-attachments/assets/1268d925-392c-46e5-a07a-1fb2d60fe42f" />
     <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Shantell+Sansf&duration=1&pause=1&color=8C83E7&center=true&multiline=true&repeat=false&width=435&lines=Loreink+%F0%9F%AA%BD+%E2%80%A2+Adult;Vgen+artist+%28comms+open%29" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Shantell+Sansf&duration=1&pause=1&color=c73550&center=true&multiline=true&repeat=false&width=435&lines=Loreink+%F0%9F%AA%BD+%E2%80%A2+Adult;Vgen+artist+%28comms+open%29" alt="Typing SVG" /></a>
 </div>
 
 <div align="center">
@@ -44,19 +44,17 @@
 </table>
 
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&size=43&pause=1000&color=8C83E7&center=true&vCenter=true&width=915&height=70&lines=%22The+one+who+lives+is+the+one+left+with+all+the+pain%2C+aren't+they%3F%22" alt="Typing SVG" /></a>
-
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&size=30&duration=1&pause=1&color=C73550&center=true&vCenter=true&multiline=true&repeat=false&width=500&height=200&lines=I'ma%E2%81%9Fstart%E2%81%9Fa%E2%81%9Ffire%2C+oh%2C+I%E2%81%9Flike+a+little%E2%81%9Fdrama;Call+the+firefighter%2C+call+me+crazy%2C+call+it+karma;Got+you+burnin'+so+hot%2C+you'll+be+beggin'+for+water;I'ma+start+a+fire%2C+I'm+a+firestarter" alt="Typing SVG" /></a>
+  
   <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TWXSTEDS41NT&color=8C83E7&style=for-the-badge&label=FALLEN+SOLDIERS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=TWXSTEDS41NT&color=c73550&style=for-the-badge&label=MY+FABULOUS+LITTLE+CREATURES" alt="Profile Views" />
 </p>
 
-<a href="https://data-card-for-spotify.herokuapp.com/card?user_id=31rdt6p77gm5j2rpm7ta4k7cblwq">
-  <img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=31rdt6p77gm5j2rpm7ta4k7cblwq" alt="Data Card for Spotify">
-</a>
+<img width="2047" height="1077" alt="evelynn" src="https://github.com/user-attachments/assets/55af7b4f-3038-4b02-a50b-772bfe94eec3" />
 
 <table>
   <tr>
-    <td> <img width="2048" height="1170" alt="banner 3" src="https://github.com/user-attachments/assets/cc295619-95da-4e65-853d-fa27105368d6" /> 
+    <td> <img width="1500" height="500" alt="eve banner" src="https://github.com/user-attachments/assets/1b520935-9b24-4e3f-a722-6956699f9fdd" />
     <p align="center"> 𝐈𝐍𝐓𝐄𝐑𝐄𝐒𝐓
         <ul align="center">
         <li> 𝐀𝐧𝐢𝐦𝐚𝐭𝐢𝐨𝐧
@@ -66,7 +64,7 @@
         <li> 𝐕𝐭𝐮𝐛𝐞𝐫 
         <li> 𝐇𝐨𝐛𝐛𝐲 𝐫𝐞𝐥𝐚𝐭𝐞𝐝 (𝐦𝐮𝐬𝐢𝐜 𝐠𝐞𝐧𝐫𝐞, 𝐚𝐫𝐭𝐬 & 𝐜𝐫𝐚𝐟𝐭 𝐞𝐭𝐜)
       </ul>
-    <td> <img width="2048" height="1170" alt="banner 5" src="https://github.com/user-attachments/assets/d6898644-48d7-426d-9b8b-e909deb0bf92" />
+    <td> <img width="1500" height="500" alt="eve banner 2" src="https://github.com/user-attachments/assets/b5b62dd3-8581-4c63-b7d2-e53b0aaa9326" />
       <p align="center"> 𝐁𝐎𝐔𝐍𝐃𝐀𝐑𝐈𝐄𝐒
       <ul align="center">
         <li> 𝐈 𝐚𝐥𝐰𝐚𝐲𝐬 𝐀𝐅𝐊 (𝐖2𝐈 𝐫𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝𝐞𝐝)

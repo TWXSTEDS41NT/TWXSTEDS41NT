@@ -118,3 +118,9 @@
 </td>
 </table>
 
+<table>
+  <tr>
+    <td><img width="668" height="588" alt="Screenshot 2026-11-10 180036" src="https://github.com/user-attachments/assets/90ace5f0-2130-40d8-b388-c820aedf22d9" />
+    <td><img width="688" height="588" alt="Screenshot 2026-11-10 180209" src="https://github.com/user-attachments/assets/3b4b54ed-5ab3-4b31-b0a6-a2921985970c" />
+</td>
+</table>

@@ -1,9 +1,9 @@
 <table>
   <tr>
-    <td><img width="480" height="668" alt="eve profile" src="https://github.com/user-attachments/assets/851194cd-f475-4f16-9424-57cf4e0e8e3b" />
-    <td> <div align="center"> <img width="300" height="300" alt="eve icon" src="https://github.com/user-attachments/assets/1268d925-392c-46e5-a07a-1fb2d60fe42f" />
-    <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Shantell+Sansf&duration=1&pause=1&color=c73550&center=true&multiline=true&repeat=false&width=435&lines=Loreink+%F0%9F%AA%BD+%E2%80%A2+Adult;Vgen+artist+%28comms+open%29" alt="Typing SVG" /></a>
+  <td><img width="714" height="689" alt="tumblr_125f8fe166ec4c1bb826f30359456a56_98bbc452_1280" src="https://github.com/user-attachments/assets/eeccda74-cb24-4d82-b1d5-c47fe522feb8" />
+  <td><div align="center"> <img width="499" height="500" alt="femme" src="https://github.com/user-attachments/assets/0011b108-3a31-47e9-a82d-ffef3e335824" />
+<div align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Shantell+Sansf&duration=1&pause=1&color=DD6191&center=true&multiline=true&repeat=false&width=435&lines=Loreink+%F0%9F%AA%BD+%E2%80%A2+Adult;Vgen+artist+%28comms+open%29" alt="Typing SVG" /></a>
 </div>
 
 <div align="center">
@@ -40,21 +40,15 @@
 <a href="https://github.com/reiningcloud">𝚁𝚎𝚒</a> 
 </details>
   </div>
-</td>
 </table>
 
-<div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&size=30&duration=1&pause=1&color=C73550&center=true&vCenter=true&multiline=true&repeat=false&width=500&height=200&lines=I'ma%E2%81%9Fstart%E2%81%9Fa%E2%81%9Ffire%2C+oh%2C+I%E2%81%9Flike+a+little%E2%81%9Fdrama;Call+the+firefighter%2C+call+me+crazy%2C+call+it+karma;Got+you+burnin'+so+hot%2C+you'll+be+beggin'+for+water;I'ma+start+a+fire%2C+I'm+a+firestarter" alt="Typing SVG" /></a>
-  
   <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TWXSTEDS41NT&color=c73550&style=for-the-badge&label=MY+FABULOUS+LITTLE+CREATURES" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=TWXSTEDS41NT&color=DD6191&style=for-the-badge&label=MY+DARLING+IN+HELL" alt="Profile Views" />
 </p>
-
-<img width="2047" height="1077" alt="evelynn" src="https://github.com/user-attachments/assets/55af7b4f-3038-4b02-a50b-772bfe94eec3" />
 
 <table>
   <tr>
-    <td> <img width="1500" height="500" alt="eve banner" src="https://github.com/user-attachments/assets/1b520935-9b24-4e3f-a722-6956699f9fdd" />
+    <td>
     <p align="center"> 𝐈𝐍𝐓𝐄𝐑𝐄𝐒𝐓
         <ul align="center">
         <li> 𝐀𝐧𝐢𝐦𝐚𝐭𝐢𝐨𝐧
@@ -64,8 +58,9 @@
         <li> 𝐕𝐭𝐮𝐛𝐞𝐫 
         <li> 𝐇𝐨𝐛𝐛𝐲 𝐫𝐞𝐥𝐚𝐭𝐞𝐝 (𝐦𝐮𝐬𝐢𝐜 𝐠𝐞𝐧𝐫𝐞, 𝐚𝐫𝐭𝐬 & 𝐜𝐫𝐚𝐟𝐭 𝐞𝐭𝐜)
       </ul>
-    <td> <img width="1500" height="500" alt="eve banner 2" src="https://github.com/user-attachments/assets/b5b62dd3-8581-4c63-b7d2-e53b0aaa9326" />
-      <p align="center"> 𝐁𝐎𝐔𝐍𝐃𝐀𝐑𝐈𝐄𝐒
+    <td><img width="540" height="301" alt="tumblr_2b176dae0ed330f8ca3ee7b6bd2925d8_f0660951_540" src="https://github.com/user-attachments/assets/54451baf-1a42-42eb-b0f2-76abecddbc3d" />
+
+   <p align="center"> 𝐁𝐎𝐔𝐍𝐃𝐀𝐑𝐈𝐄𝐒
       <ul align="center">
         <li> 𝐈 𝐚𝐥𝐰𝐚𝐲𝐬 𝐀𝐅𝐊 (𝐖2𝐈 𝐫𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝𝐞𝐝)
         <li> 𝐂+𝐇 𝐚𝐥𝐥𝐨𝐰𝐞𝐝 𝐢𝐟 𝐈 𝐬𝐢𝐭 𝐚𝐥𝐨𝐧𝐞
@@ -85,6 +80,8 @@
              </ul>
 </table>
 
+<div align="center">
+<img width="1400" height="350" alt="divider" src="https://github.com/user-attachments/assets/6e569295-6874-4502-8bfe-b3ba8f45155a" />
 <details>
 <summary>𝐘𝐨𝐮 𝐜𝐚𝐦𝐞 𝐭𝐡𝐢𝐬 𝐟𝐚𝐫, 𝐰𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 𝐦𝐲 𝐲𝐮𝐦𝐞𝐬𝐥𝐨𝐩 𝐜𝐨𝐫𝐧𝐞𝐫 .ᐟ.ᐟ </summary>
 

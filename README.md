@@ -46,6 +46,7 @@
   <img src="https://komarev.com/ghpvc/?username=TWXSTEDS41NT&color=DD6191&style=for-the-badge&label=MY+DARLING+IN+HELL" alt="Profile Views" />
 </p>
 
+<div align="center">
 <table>
   <tr>
     <td> <img width="375" height="400" alt="image" src="https://github.com/user-attachments/assets/7c49c26a-0a33-48dc-aa3c-1d0b569c5749" />

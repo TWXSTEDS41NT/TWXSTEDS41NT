@@ -49,8 +49,7 @@
 <div align="center">
 <table>
   <tr>
-    <td> <img width="375" height="400" alt="image" src="https://github.com/user-attachments/assets/7c49c26a-0a33-48dc-aa3c-1d0b569c5749" />
-  <p align="center"> 𝐈𝐍𝐓𝐄𝐑𝐄𝐒𝐓
+    <td><p align="center"> 𝐈𝐍𝐓𝐄𝐑𝐄𝐒𝐓
         <ul align="center">
         <li> 𝐀𝐧𝐢𝐦𝐚𝐭𝐢𝐨𝐧
         <li> 𝐌𝐚𝐧𝐠𝐚/𝐌𝐚𝐧𝐡𝐰𝐚/𝐌𝐚𝐧𝐡𝐮𝐚
@@ -59,8 +58,7 @@
         <li> 𝐕𝐭𝐮𝐛𝐞𝐫 
         <li> 𝐇𝐨𝐛𝐛𝐲 𝐫𝐞𝐥𝐚𝐭𝐞𝐝 (𝐦𝐮𝐬𝐢𝐜 𝐠𝐞𝐧𝐫𝐞, 𝐚𝐫𝐭𝐬 & 𝐜𝐫𝐚𝐟𝐭 𝐞𝐭𝐜)
       </ul>
-    <td><img width="375" height="400" alt="image" src="https://github.com/user-attachments/assets/eae3a09c-a4e8-49db-b892-a5eefc46ffaf" />
-   <p align="center"> 𝐁𝐎𝐔𝐍𝐃𝐀𝐑𝐈𝐄𝐒
+    <td><p align="center"> 𝐁𝐎𝐔𝐍𝐃𝐀𝐑𝐈𝐄𝐒
       <ul align="center">
         <li> 𝐈 𝐚𝐥𝐰𝐚𝐲𝐬 𝐀𝐅𝐊 (𝐖2𝐈 𝐫𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝𝐞𝐝)
         <li> 𝐂+𝐇 𝐚𝐥𝐥𝐨𝐰𝐞𝐝 𝐢𝐟 𝐈 𝐬𝐢𝐭 𝐚𝐥𝐨𝐧𝐞

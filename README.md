@@ -48,8 +48,7 @@
 
 <table>
   <tr>
-    <td><img width="540" height="300" alt="tumblr_327c02e0e28f3daa3d58d9fe09953a92_6b4fde07_540" src="https://github.com/user-attachments/assets/c499d47c-cde0-41ae-a380-0d97380fc327" />
-  
+    <td> <img width="375" height="400" alt="image" src="https://github.com/user-attachments/assets/7c49c26a-0a33-48dc-aa3c-1d0b569c5749" />
   <p align="center"> 𝐈𝐍𝐓𝐄𝐑𝐄𝐒𝐓
         <ul align="center">
         <li> 𝐀𝐧𝐢𝐦𝐚𝐭𝐢𝐨𝐧
@@ -59,8 +58,7 @@
         <li> 𝐕𝐭𝐮𝐛𝐞𝐫 
         <li> 𝐇𝐨𝐛𝐛𝐲 𝐫𝐞𝐥𝐚𝐭𝐞𝐝 (𝐦𝐮𝐬𝐢𝐜 𝐠𝐞𝐧𝐫𝐞, 𝐚𝐫𝐭𝐬 & 𝐜𝐫𝐚𝐟𝐭 𝐞𝐭𝐜)
       </ul>
-    <td><img width="540" height="300" alt="tumblr_2b176dae0ed330f8ca3ee7b6bd2925d8_f0660951_540" src="https://github.com/user-attachments/assets/54451baf-1a42-42eb-b0f2-76abecddbc3d" />
-
+    <td><img width="375" height="400" alt="image" src="https://github.com/user-attachments/assets/eae3a09c-a4e8-49db-b892-a5eefc46ffaf" />
    <p align="center"> 𝐁𝐎𝐔𝐍𝐃𝐀𝐑𝐈𝐄𝐒
       <ul align="center">
         <li> 𝐈 𝐚𝐥𝐰𝐚𝐲𝐬 𝐀𝐅𝐊 (𝐖2𝐈 𝐫𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝𝐞𝐝)

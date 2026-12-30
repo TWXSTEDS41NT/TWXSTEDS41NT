@@ -79,7 +79,8 @@
 </table>
 
 <div align="center">
-<img width="1400" height="350" alt="divider" src="https://github.com/user-attachments/assets/6e569295-6874-4502-8bfe-b3ba8f45155a" />
+<img width="1400" height="350" alt="divider" src="https://github.com/user-attachments/assets/5218e3a9-c936-4426-a12d-c27e7a3bbf79" />
+
 <details>
 <summary>𝐘𝐨𝐮 𝐜𝐚𝐦𝐞 𝐭𝐡𝐢𝐬 𝐟𝐚𝐫, 𝐰𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 𝐦𝐲 𝐲𝐮𝐦𝐞𝐬𝐥𝐨𝐩 𝐜𝐨𝐫𝐧𝐞𝐫 .ᐟ.ᐟ </summary>
 

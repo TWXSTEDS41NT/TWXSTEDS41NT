@@ -99,8 +99,12 @@
 <a href="https://github.com/pt-hall-of-media">𝙿𝚘𝚗𝚢𝚝𝚘𝚠𝚗'𝚜 𝚂𝚎𝚙𝚑𝚒𝚛𝚘𝚝𝚑</a>
 <p align="center"> 𝚂𝚎𝚙𝚑𝚒𝚛𝚘𝚝𝚑 𝚢𝚞𝚖𝚎 🪽
 𝚂𝚎𝚕𝚎𝚌𝚝𝚒𝚟𝚎 𝚜𝚑𝚊𝚛𝚎
-<p align="center">
-<img width="688" height="344" alt="ship 1" src="https://github.com/user-attachments/assets/c92db96e-322f-4de3-8aae-d74cd140eaa1" />
+
+<table>
+  <tr>
+    <td><img width="370" height="493" alt="profile 1" src="https://github.com/user-attachments/assets/65275fb3-351c-45e9-9f82-ce5c4790db78" />
+    <td><img width="370" height="493" alt="profile 2" src="https://github.com/user-attachments/assets/2ec08433-d511-49d2-89dd-7585c29ba79c" />
+</table>
 
 <table>
   <tr>
@@ -110,6 +114,9 @@
 </table>
 
 <img width="750" height="250" alt="anotha one" src="https://github.com/user-attachments/assets/00bca504-e5c8-4354-ae00-2ed98a271874" />
+
+<div align="center">
+<img width="525" height="700" alt="image" src="https://github.com/user-attachments/assets/89c9f9d5-c0ba-40a9-bda8-a9af0bd773f1" />
 
 <table>
   <tr>

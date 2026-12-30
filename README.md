@@ -1,7 +1,8 @@
 <table>
   <tr>
   <td><img width="714" height="689" alt="tumblr_125f8fe166ec4c1bb826f30359456a56_98bbc452_1280" src="https://github.com/user-attachments/assets/eeccda74-cb24-4d82-b1d5-c47fe522feb8" />
-  <td><div align="center"> <img width="499" height="500" alt="femme" src="https://github.com/user-attachments/assets/0011b108-3a31-47e9-a82d-ffef3e335824" />
+  <td><div align="center"><img width="375" height="456" alt="image" src="https://github.com/user-attachments/assets/d7f65e0e-0be0-4314-b79c-21d6c7ee9a33" />
+
 <div align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Shantell+Sansf&duration=1&pause=1&color=DD6191&center=true&multiline=true&repeat=false&width=435&lines=Loreink+%F0%9F%AA%BD+%E2%80%A2+Adult;Vgen+artist+%28comms+open%29" alt="Typing SVG" /></a>
 </div>

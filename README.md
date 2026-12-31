@@ -100,6 +100,7 @@
 <p align="center"> 𝚂𝚎𝚙𝚑𝚒𝚛𝚘𝚝𝚑 𝚢𝚞𝚖𝚎 🪽
 𝚂𝚎𝚕𝚎𝚌𝚝𝚒𝚟𝚎 𝚜𝚑𝚊𝚛𝚎
 
+# 𝐈𝐧𝐭𝐫𝐨𝐝𝐮𝐜𝐞 𝐓𝐡𝐞 𝐅𝐀𝐋𝐒𝐄 𝐀𝐍𝐆𝐄𝐋𝐒 #
 <table>
   <tr> <div align="center">
     <td width="50%">  <p align="center"> <img width="370" height="493" alt="profile 1" src="https://github.com/user-attachments/assets/65275fb3-351c-45e9-9f82-ce5c4790db78" />
@@ -109,7 +110,7 @@
 A Chief Medical officer of Shinra Electric Power Company. She was assigned to leads medical operations and advises on health strategy, especially for SOLDIERs and the rest of the experiment subject.
     
  <p align="center">     
-  Back in [ μ ] – εγλ 1992 (when she was 15) she signed up for SOLDIER program, undergo mako infusion only to discovered her system been in abnormally create new flow instead during experiment; which leads to her position as EMT while assigned to several missions along with Sephiroth.
+  Back in [ μ ] – εγλ 1992 (when she was 15) she signed up for SOLDIER program, undergo mako infusion only to discovered her system been in abnormally create own materias (formed as her heterochromic eyes) during experiment; which leads to her position as EMT while assigned to several missions along with Sephiroth.
    
    <td width="50%">  <p align="center"> 
 A legendary First Class SOLDIER in Shinra Electric Power Company, the iconic super-soldier created through Shinra's Jenova experiments who snaps after learning his origins and tries to become a god by wounding the planet.

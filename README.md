@@ -101,9 +101,9 @@
 𝚂𝚎𝚕𝚎𝚌𝚝𝚒𝚟𝚎 𝚜𝚑𝚊𝚛𝚎
 
 <table>
-  <tr>
-    <td width="50%"><img width="370" height="493" alt="profile 1" src="https://github.com/user-attachments/assets/65275fb3-351c-45e9-9f82-ce5c4790db78" />
-    <td width="50%"><img width="370" height="493" alt="profile 2" src="https://github.com/user-attachments/assets/2ec08433-d511-49d2-89dd-7585c29ba79c" />
+  <tr> <div align="center">
+    <td width="50%">  <p align="center"> <img width="370" height="493" alt="profile 1" src="https://github.com/user-attachments/assets/65275fb3-351c-45e9-9f82-ce5c4790db78" />
+    <td width="50%">  <p align="center"> <img width="370" height="493" alt="profile 2" src="https://github.com/user-attachments/assets/2ec08433-d511-49d2-89dd-7585c29ba79c" />
   <tr>
     <td width="50%">  <p align="center">
 A Chief Medical officer of Shinra Electric Power Company. She was assigned to leads medical operations and advises on health strategy, especially for SOLDIERs and the rest of the experiment subject.

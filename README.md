@@ -124,7 +124,14 @@ Sephiroth was raised and trained under Hojo's tutelage, where he learned that a 
     <td><img width="198" height="112" alt="image" src="https://github.com/user-attachments/assets/ff68a38a-3931-4e5f-9147-b2316b45c9d7" />
 </table>
 
+  <details>
+    <summary>𝐅𝐚𝐥𝐬𝐞 𝐀𝐧𝐠𝐞𝐥𝐬 𝐀𝐫𝐭𝐝𝐮𝐦𝐩𝐬</summary>
 <img width="750" height="250" alt="anotha one" src="https://github.com/user-attachments/assets/00bca504-e5c8-4354-ae00-2ed98a271874" />
+<img width="619" height="827" alt="Screenshot_2026-06-02_141351" src="https://github.com/user-attachments/assets/cea881ce-0568-4062-9602-eb03212db663" />
+<img width="700" height="520" alt="SephiLore" src="https://github.com/user-attachments/assets/ad5cce60-74d6-4530-9349-46a809753b0a" />
+<img width="2604" height="1988" alt="SNOW_20260805_063950_957" src="https://github.com/user-attachments/assets/3f204031-c103-4563-b03c-5df325686cee" />
+<p align="center">  𝐀𝐫𝐭 𝐁𝐲 𝐓𝐚𝐞𝐉𝐲𝐢𝐞
+</details>
 
 <div align="center">
 <img width="1050" height="1400" alt="image" src="https://github.com/user-attachments/assets/2fd79158-1fd9-4b1b-aadd-e8e7d5866ffc" />
@@ -136,9 +143,6 @@ Sephiroth was raised and trained under Hojo's tutelage, where he learned that a 
 </td>
 </table>
 
-<img width="619" height="827" alt="Screenshot_2026-06-02_141351" src="https://github.com/user-attachments/assets/cea881ce-0568-4062-9602-eb03212db663" />
-<img width="1400" height="1050" alt="SephiLore" src="https://github.com/user-attachments/assets/ad5cce60-74d6-4530-9349-46a809753b0a" />
-
 <img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/6789bb4b-9896-4310-964f-7a531b7c5a3a" />
 <table>
   <tr>
@@ -146,3 +150,4 @@ Sephiroth was raised and trained under Hojo's tutelage, where he learned that a 
     <td><img width="443" height="612" alt="image" src="https://github.com/user-attachments/assets/5e1ab587-964e-4248-b958-9ff2267f09fc" />
 </td>
 </table>
+</details>

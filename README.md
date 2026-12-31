@@ -136,6 +136,8 @@ Sephiroth was raised and trained under Hojo's tutelage, where he learned that a 
 </td>
 </table>
 
+<img width="619" height="827" alt="Screenshot_2026-06-02_141351" src="https://github.com/user-attachments/assets/cea881ce-0568-4062-9602-eb03212db663" />
+
 <img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/6789bb4b-9896-4310-964f-7a531b7c5a3a" />
 <table>
   <tr>

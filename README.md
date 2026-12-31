@@ -102,16 +102,16 @@
 
 <table>
   <tr>
-    <td><img width="370" height="493" alt="profile 1" src="https://github.com/user-attachments/assets/65275fb3-351c-45e9-9f82-ce5c4790db78" />
-    <td><img width="370" height="493" alt="profile 2" src="https://github.com/user-attachments/assets/2ec08433-d511-49d2-89dd-7585c29ba79c" />
+    <td width="50%"><img width="370" height="493" alt="profile 1" src="https://github.com/user-attachments/assets/65275fb3-351c-45e9-9f82-ce5c4790db78" />
+    <td width="50%"><img width="370" height="493" alt="profile 2" src="https://github.com/user-attachments/assets/2ec08433-d511-49d2-89dd-7585c29ba79c" />
   <tr>
-    <td>  <p align="center">
+    <td width="50%">  <p align="center">
 A Chief Medical officer of Shinra Electric Power Company. She was assigned to leads medical operations and advises on health strategy, especially for SOLDIERs and the rest of the experiment subject.
     
  <p align="center">     
   Back in [ μ ] – εγλ 1992 (when she was 15) she signed up for SOLDIER program, undergo mako infusion only to discovered her system been in abnormally create new flow instead during experiment; which leads to her position as EMT while assigned to several missions along with Sephiroth.
    
-   <td>  <p align="center"> 
+   <td width="50%">  <p align="center"> 
 A legendary First Class SOLDIER in Shinra Electric Power Company, the iconic super-soldier created through Shinra's Jenova experiments who snaps after learning his origins and tries to become a god by wounding the planet.
  <p align="center"> 
 Sephiroth was raised and trained under Hojo's tutelage, where he learned that a good SOLDIER needs to be strong in body, mind, and heart and that a hardened heart, ruthless and devoid of hesitation, is a sign of strength. In order to achieve this, Hojo subjected Sephiroth to immense physical pain and instructed the boy to endure the pain to unlock his true strength.   

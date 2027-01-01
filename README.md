@@ -52,8 +52,10 @@
 <table>
   <tr>
     <td><p align="center"> <img width="2000" height="1125" alt="banner 1" src="https://github.com/user-attachments/assets/a8b4fd14-495c-46c6-8f60-560b06177d15" />
+    <td><p align="center"> <img width="2000" height="1125" alt="banner 2" src="https://github.com/user-attachments/assets/492bfd66-ee6e-4e8f-8ce4-d5fe979a7a90" />
 
-  <ul align="center">
+  <tr>
+    <td> <ul align="center">
         <li> 𝐀𝐧𝐢𝐦𝐚𝐭𝐢𝐨𝐧
         <li> 𝐌𝐚𝐧𝐠𝐚/𝐌𝐚𝐧𝐡𝐰𝐚/𝐌𝐚𝐧𝐡𝐮𝐚
         <li> 𝐉𝐑𝐏𝐆 & 𝐕𝐢𝐬𝐮𝐚𝐥 𝐍𝐨𝐯𝐞𝐥𝐬
@@ -61,9 +63,8 @@
         <li> 𝐕𝐭𝐮𝐛𝐞𝐫 
         <li> 𝐇𝐨𝐛𝐛𝐲 𝐫𝐞𝐥𝐚𝐭𝐞𝐝 (𝐦𝐮𝐬𝐢𝐜 𝐠𝐞𝐧𝐫𝐞, 𝐚𝐫𝐭𝐬 & 𝐜𝐫𝐚𝐟𝐭 𝐞𝐭𝐜)
       </ul>
-    <td><p align="center"> <img width="2000" height="1125" alt="banner 2" src="https://github.com/user-attachments/assets/492bfd66-ee6e-4e8f-8ce4-d5fe979a7a90" />
-
-  <ul align="center">
+      
+  <td><ul align="center">
         <li> 𝐈 𝐚𝐥𝐰𝐚𝐲𝐬 𝐀𝐅𝐊 (𝐖2𝐈 𝐫𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝𝐞𝐝)
         <li> 𝐂+𝐇 𝐚𝐥𝐥𝐨𝐰𝐞𝐝 𝐢𝐟 𝐈 𝐬𝐢𝐭 𝐚𝐥𝐨𝐧𝐞
         <li> 𝐘𝐮𝐦𝐞𝐬𝐡𝐢𝐩𝐩𝐞𝐫𝐬 (𝐟𝐫𝐢𝐞𝐧𝐝 𝐨𝐧𝐥𝐲)
